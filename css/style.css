@@ -1,0 +1,93 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+#container{
+	width: 550px;
+	height: 550px;
+	background-image: url('https://i.ibb.co.com/qLLq5dz8/Chat-GPT-Image-May-5-2026-01-17-56-AM.png');
+	margin: 0 auto;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: cover;
+
+	/* shadow */
+	box-shadow: 0px 10px 30px rgba(0,0,0,0.5);
+	border-radius: 15px;
+}
+
+#calculator{
+	width: 320px;
+	height: 510px;
+	background:#ffffff;
+	margin: 25px auto;
+	top: 25px;	
+	position: relative;
+	border-radius: 30px;
+
+	/* shadow */
+	box-shadow: 0px 10px 25px rgba(0,0,0,0.6);
+}
+
+#result{
+	height: 120px;
+}
+
+#history{
+	height: 30px;
+	text-align: right;
+	margin: 0 15px;
+	color: #000000;
+	font-size: 15px;
+	font-weight: bold;
+}
+
+#output{
+	height: 70px;
+	text-align: right;
+	margin: 0 15px;
+	color: #000000;
+	font-size: 35px;
+	font-weight: bold;
+}
+
+#keyboard{
+	height: 430px;
+}
+
+.operator,.number{
+	width: 50px;
+	height: 50px;
+	margin: 14px;
+	float: left;
+	border-radius: 15px;
+	font-weight: bold;
+	font-size: 18px;
+	border: none;
+
+	/* button shadow */
+	box-shadow: 0px 5px 10px rgba(0,0,0,0.4);
+}
+
+.number{
+	background: #8A2BE2;
+	color: #000000;
+}
+
+.operator,.number{
+	cursor: pointer;
+}
+
+.operator:focus,.number:focus{
+	outline: 0;
+}
+
+/* hover shadow effect */
+.operator:hover,
+.number:hover{
+	box-shadow: 0px 10px 20px rgba(0,0,0,0.6);
+	transform: scale(1.05);
+	transition: 0.3s;
+}
